@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DWGLens — Free DWG &amp; DXF CAD Editor with Two-Way Google Gemini Portal</title>
+  <meta name="description" content="Open binary .DWG and .DXF CAD drawings 100% locally on Android, export clean zones to Google Gemini, draw Gemini revisions back onto your plan, and save standard .DXF for LibreCAD or any desktop CAD — free, with no subscriptions." />
+  <meta name="theme-color" content="#070B14" />
+  <link rel="canonical" href="https://capitantitaniumneo.github.io/dwglens.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="DWGLens — Free DWG &amp; DXF CAD Editor for Google Gemini" />
+  <meta property="og:description" content="100% local DWG/DXF viewer &amp; 2D CAD editor for Android with Two-Way Gemini Portal (Gemini Out → Gemini In), OSNAP/OTRACK, Multi-Dimension, and Vector PDF plotting." />
+  <meta property="og:url" content="https://capitantitaniumneo.github.io/dwglens.html" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "DWGLens: DWG/DXF Gemini Portal",
+        "alternateName": "DWGLens",
+        "operatingSystem": "Android",
+        "applicationCategory": "ProductivityApplication",
+        "softwareVersion": "1.0.35",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.dwglens.app",
+        "url": "https://capitantitaniumneo.github.io/dwglens.html",
+        "inLanguage": "en",
+        "description": "Free standalone Android DWG and DXF CAD viewer and 2D editor built around a two-way Google Gemini Portal (Gemini Out and Gemini In). Works 100% locally offline with OSNAP, OTRACK, Multi-Dimension, smart layers, vector PDF plotting, and standard DXF export compatible with LibreCAD and desktop CAD.",
+        "featureList": [
+          "100% local binary .DWG and .DXF reading with zero cloud uploads",
+          "Two-Way Google Gemini Portal (Gemini Out PDF/TXT reports and Gemini In drawing patches)",
+          "Mobile 2D CAD Editor: Line, Circle, Rectangle, Arrow, Hatch, Text, Markup, Move, Copy, Rotate, Trim, Wipeout",
+          "Live Color and Lineweight (mm) toolbar with auto-unhide for hidden target layers",
+          "OSNAP (including Dimension endpoints) + dotted OTRACK orthogonal tracking + 2.3x Touch Loupe",
+          "Multi-Dimension continuous chain mode with 5 terminator styles and 1:1 neighbor alignment",
+          "Vector PDF Plotter (A4-A0, plotter rolls, CTB Monochrome/Black+Accent with DWGLens_* real colors)",
+          "Standard .DXF and 1-tap .ZIP export compatible with LibreCAD and desktop CAD",
+          "78 languages with full RTL support"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How can I open a DWG file and analyze it with Google Gemini?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Raw .DWG files cannot be opened directly in AI chat windows. Open your .DWG or .DXF drawing locally in DWGLens, mark the exact zone you want checked, hide unnecessary layers, and export a Gemini Report (.PDF) or structured CAD data (.TXT). Upload that package to Google Gemini to ask engineering, quantity (BOQ), or layout questions with accurate coordinates, layers, and dimensions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can Google Gemini draw back onto my DWG or DXF blueprint?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Through the built-in Gemini In portal, you can paste Gemini's structured reply or load a .TXT patch directly into DWGLens. The app draws new lines, polylines, notes, and revisions onto a dedicated DWGLens_Gemini layer with live preview and Undo, ready to save as .DXF or print to PDF."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is DWGLens free, or does it require a CAD subscription?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DWGLens is completely free with no subscriptions, no paywalls, and no account registration required. All viewing, editing, OSNAP, Multi-Dimension, layer management, vector PDF plotting, and Gemini Portal tools are unlocked immediately. The app is supported only by a single small top banner."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does DWGLens work with LibreCAD and other free desktop CAD software?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. DWGLens opens both binary .DWG and .DXF drawings and saves edits as standard .DXF files (or 1-tap .ZIP archives) preserving layers, colors, lineweights, and print layouts. These .DXF files open cleanly in LibreCAD and any standard desktop CAD program without requiring expensive subscriptions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can clients, homeowners, or students use DWGLens without CAD training?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Engineers can send a .DWG or .DXF plan to a client or student who can open it on Android for free, measure rooms, place a simple markup note or comment box (for example, a bathroom or layout revision), and send it back as a lightweight PDF or DXF without installing heavy desktop CAD software."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does DWGLens upload my confidential blueprints to the cloud?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. DWGLens processes .DWG and .DXF files 100% locally on your Android device and works offline. Your drawings never leave your phone unless you explicitly choose to share or export a file."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-deep: #070B14;
+      --bg-canvas: #090D16;
+      --bg-surface: #12192B;
+      --border-subtle: #1E293B;
+      --border-strong: #334155;
+      --cyan-dark: #0891B2;
+      --cyan: #06B6D4;
+      --emerald: #10B981;
+      --emerald-light: #34D399;
+      --text-main: #F1F5F9;
+      --text-muted: #94A3B8;
+      --font-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+    }
+
+    body {
+      min-height: 100vh;
+      background-color: var(--bg-deep);
+      background-image:
+        linear-gradient(rgba(6, 182, 212, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(6, 182, 212, 0.04) 1px, transparent 1px),
+        radial-gradient(circle at 18% 10%, rgba(6, 182, 212, 0.12), transparent 38%),
+        radial-gradient(circle at 82% 16%, rgba(16, 185, 129, 0.10), transparent 40%);
+      background-size: 32px 32px, 32px 32px, 100% 100%, 100% 100%;
+    }
+
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { color: var(--emerald-light); }
+
+    .container {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Bar matching DWGLens App Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(7, 11, 20, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      height: 64px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text-main);
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.01em;
+    }
+
+    .brand-tag {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--emerald-light);
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      align-items: center;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 999px;
+      padding: 3px;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-family: inherit;
+      font-weight: 600;
+      transition: all 0.18s ease;
+    }
+
+    .lang-btn.active {
+      background: linear-gradient(135deg, var(--cyan-dark), var(--emerald));
+      color: #070B14;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 56px 0 36px;
+      text-align: center;
+    }
+
+    .portal-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(18, 25, 43, 0.92);
+      border: 1px solid rgba(6, 182, 212, 0.45);
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--cyan);
+      margin-bottom: 20px;
+      box-shadow: 0 0 24px rgba(6, 182, 212, 0.12);
+    }
+
+    .portal-pill .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 8px var(--emerald);
+    }
+
+    .hero h1 {
+      font-size: clamp(1.85rem, 4.4vw, 3rem);
+      line-height: 1.15;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      max-width: 820px;
+      margin: 0 auto 16px;
+    }
+
+    .hero h1 .accent {
+      background: linear-gradient(90deg, var(--cyan), var(--emerald-light));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p.lead {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      max-width: 700px;
+      margin: 0 auto 28px;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--cyan), var(--emerald));
+      color: #070B14;
+      box-shadow: 0 8px 24px rgba(6, 182, 212, 0.25);
+    }
+
+    .btn-primary:hover {
+      color: #070B14;
+      transform: translateY(-1px);
+      box-shadow: 0 10px 28px rgba(16, 185, 129, 0.32);
+    }
+
+    .btn-secondary {
+      background: var(--bg-surface);
+      color: var(--text-main);
+      border: 1px solid var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      color: var(--cyan);
+      border-color: var(--cyan);
+    }
+
+    .status-strip {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .status-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(9, 13, 22, 0.9);
+      border: 1px solid var(--border-subtle);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    .status-chip strong { color: var(--emerald-light); font-weight: 600; }
+
+    /* Sections */
+    section {
+      padding: 36px 0;
+    }
+
+    .section-head {
+      margin-bottom: 22px;
+    }
+
+    .section-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--cyan);
+      margin-bottom: 6px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.35rem, 2.8vw, 1.85rem);
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    /* 3-step Gemini Portal flow */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+    }
+
+    .step-card {
+      background: linear-gradient(180deg, rgba(18, 25, 43, 0.92), rgba(9, 13, 22, 0.96));
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 20px;
+      position: relative;
+    }
+
+    .step-num {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--emerald-light);
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .step-card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+      color: var(--text-main);
+    }
+
+    .step-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    /* Feature Grid */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: rgba(18, 25, 43, 0.78);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 20px;
+      transition: border-color 0.18s ease;
+    }
+
+    .card:hover {
+      border-color: rgba(6, 182, 212, 0.45);
+    }
+
+    .card-badge {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      padding: 3px 9px;
+      border-radius: 8px;
+      background: rgba(6, 182, 212, 0.12);
+      color: var(--cyan);
+      border: 1px solid rgba(6, 182, 212, 0.3);
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .layer-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 12px;
+    }
+
+    .layer-pill {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-strong);
+      color: var(--text-main);
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    details.faq-item {
+      background: rgba(18, 25, 43, 0.76);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 16px 20px;
+      transition: border-color 0.18s ease;
+    }
+
+    details.faq-item[open] {
+      border-color: rgba(16, 185, 129, 0.45);
+      background: rgba(18, 25, 43, 0.94);
+    }
+
+    details.faq-item summary {
+      cursor: pointer;
+      list-style: none;
+      font-weight: 600;
+      font-size: 0.98rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--text-main);
+    }
+
+    details.faq-item summary::-webkit-details-marker { display: none; }
+
+    details.faq-item summary::after {
+      content: "+";
+      font-family: var(--font-mono);
+      font-size: 1.2rem;
+      color: var(--cyan);
+      flex-shrink: 0;
+    }
+
+    details.faq-item[open] summary::after {
+      content: "−";
+      color: var(--emerald-light);
+    }
+
+    details.faq-item p {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border-subtle);
+      font-size: 0.93rem;
+      color: var(--text-muted);
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 32px;
+      border-top: 1px solid var(--border-subtle);
+      background: rgba(7, 11, 20, 0.9);
+      padding: 28px 0 40px;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    /* Language visibility */
+    body[data-lang="en"] .lang-bg { display: none !important; }
+    body[data-lang="bg"] .lang-en { display: none !important; }
+
+    @media (max-width: 600px) {
+      .hero { padding: 36px 0 24px; }
+      .topbar-inner { height: 58px; }
+      .brand-tag { display: none; }
+    }
+  </style>
+</head>
+<body data-lang="en">
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="https://capitantitaniumneo.github.io/dwglens.html" aria-label="DWGLens Home">
+        <svg width="34" height="34" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#070B14" stroke="#1E293B" stroke-width="2"/>
+          <circle cx="32" cy="32" r="24" stroke="#06B6D4" stroke-width="2.6"/>
+          <circle cx="32" cy="32" r="18.5" stroke="#10B981" stroke-width="1.4" stroke-opacity="0.85"/>
+          <line x1="32" y1="3" x2="32" y2="11" stroke="#06B6D4" stroke-width="2.4" stroke-linecap="round"/>
+          <line x1="32" y1="53" x2="32" y2="61" stroke="#06B6D4" stroke-width="2.4" stroke-linecap="round"/>
+          <line x1="3" y1="32" x2="11" y2="32" stroke="#06B6D4" stroke-width="2.4" stroke-linecap="round"/>
+          <line x1="53" y1="32" x2="61" y2="32" stroke="#06B6D4" stroke-width="2.4" stroke-linecap="round"/>
+          <text x="32" y="32" text-anchor="middle" fill="#F1F5F9" font-family="Inter, sans-serif" font-weight="800" font-size="11.5" letter-spacing="0.4">DWG</text>
+          <text x="32" y="42.5" text-anchor="middle" fill="#34D399" font-family="ui-monospace, monospace" font-weight="700" font-size="7.5" letter-spacing="1.2">LENS</text>
+        </svg>
+        <span>DWGLens</span>
+        <span class="brand-tag">v1.0.35</span>
+      </a>
+
+      <div class="topbar-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" id="btn-en" onclick="setLang('en')">EN</button>
+          <button type="button" class="lang-btn" id="btn-bg" onclick="setLang('bg')">BG</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="portal-pill">
+        <span class="dot"></span>
+        <span>Gemini Out ➔ Gemini In · Two-Way CAD Portal</span>
+      </div>
+
+      <h1 class="lang-en">Free <span class="accent">DWG &amp; DXF CAD Editor</span> Built for Google Gemini</h1>
+      <h1 class="lang-bg">Безплатен <span class="accent">DWG &amp; DXF CAD редактор</span> с двупосочен Google Gemini портал</h1>
+
+      <p class="lead lang-en">
+        Open real binary .DWG and .DXF blueprints 100% locally on Android. Export clean zones to Google Gemini, draw Gemini's revisions right back onto your plan, and save standard .DXF files for LibreCAD or any desktop CAD — with zero subscriptions.
+      </p>
+      <p class="lead lang-bg">
+        Отваряйте реални .DWG и .DXF чертежи 100% локално на Android. Изпращайте чисти зони към Google Gemini, връщайте корекциите на Gemini директно върху плана и записвайте стандартен .DXF за LibreCAD или всяка настолна CAD програма — напълно безплатно, без абонаменти.
+      </p>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.dwglens.app" target="_blank" rel="noopener noreferrer">
+          <span class="lang-en">Open on Google Play</span>
+          <span class="lang-bg">Отвори в Google Play</span>
+        </a>
+        <a class="btn btn-secondary" href="#faq">
+          <span class="lang-en">Questions &amp; Answers (FAQ)</span>
+          <span class="lang-bg">Въпроси и отговори (FAQ)</span>
+        </a>
+      </div>
+
+      <div class="status-strip">
+        <span class="status-chip"><strong>100% Local</strong> · No Cloud Upload</span>
+        <span class="status-chip"><strong>$0</strong> · Zero Subscriptions</span>
+        <span class="status-chip"><strong>.DWG / .DXF</strong> · LibreCAD Ready</span>
+        <span class="status-chip"><strong>78</strong> Languages + RTL</span>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS WITH GEMINI -->
+    <section id="workflow">
+      <div class="section-head">
+        <div class="section-eyebrow">GEMINI OUT ➔ GEMINI IN</div>
+        <h2 class="lang-en">How DWGLens Connects CAD Blueprints with Google Gemini</h2>
+        <h2 class="lang-bg">Как DWGLens свързва CAD чертежите с Google Gemini</h2>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-num">01 · OPEN LOCAL</span>
+          <h3 class="lang-en">Open Any .DWG or .DXF Offline</h3>
+          <h3 class="lang-bg">Отворете .DWG или .DXF офлайн</h3>
+          <p class="lang-en">Load drawings directly from your phone, email, Viber, WhatsApp, or file manager. Works in both Model Space and Print Layouts with viewport clipping and proxy graphics.</p>
+          <p class="lang-bg">Зареждайте чертежи директно от телефона, имейл, Viber, WhatsApp или файловия мениджър. Работи в Model Space и Print Layouts с прокси графика и слоеве.</p>
+        </div>
+
+        <div class="step-card">
+          <span class="step-num">02 · GEMINI OUT</span>
+          <h3 class="lang-en">Frame a Zone &amp; Export Clean Data</h3>
+          <h3 class="lang-bg">Оградете зона и изнесете чисти данни</h3>
+          <p class="lang-en">Hide noisy layers, frame the exact room or detail, and export a Gemini Report (.PDF) or structured CAD text (.TXT) with coordinates, axes, dimensions, and quantities (BOQ).</p>
+          <p class="lang-bg">Скрийте излишните слоеве, оградете точния детайл и изнесете Gemini Report (.PDF) или структуриран .TXT файл с координати, оси, коти и количества (КСС).</p>
+        </div>
+
+        <div class="step-card">
+          <span class="step-num">03 · GEMINI IN</span>
+          <h3 class="lang-en">Draw Revisions Back onto the Plan</h3>
+          <h3 class="lang-bg">Начертайте промените обратно в плана</h3>
+          <p class="lang-en">Paste Gemini's structured reply into Gemini In to render new lines, polylines, and notes onto a dedicated DWGLens_Gemini layer with live preview, Undo, and .DXF / PDF export.</p>
+          <p class="lang-bg">Поставете отговора на Gemini в Gemini In и DWGLens изчертава новите линии и бележки в отделен слой DWGLens_Gemini с жив преглед, Undo и запис в .DXF / PDF.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPABILITIES -->
+    <section id="features">
+      <div class="section-head">
+        <div class="section-eyebrow">CAD CAPABILITIES · v1.0.35</div>
+        <h2 class="lang-en">Built for Engineers, Small Teams, Clients &amp; Students</h2>
+        <h2 class="lang-bg">Създадено за инженери, малки фирми, клиенти и студенти</h2>
+      </div>
+
+      <div class="features-grid">
+        <article class="card">
+          <span class="card-badge">OSNAP + OTRACK</span>
+          <h3 class="lang-en">Precision Snapping &amp; 2.3x Touch Loupe</h3>
+          <h3 class="lang-bg">Жив OSNAP магнит, OTRACK и 2.3× лупа</h3>
+          <p class="lang-en">Snap cleanly to Endpoints, Midpoints, Centers, and Dimension lines with dotted orthogonal OTRACK guides and a smart 2.3x loupe that appears only when snapping.</p>
+          <p class="lang-bg">Прецизно прихващане на краища, среди, центрове и коти, пунктирен ортогонален OTRACK и умна 2.3× лупа, която се появява само при уловен обект.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-badge">MULTI-DIMENSION</span>
+          <h3 class="lang-en">Chained Dimensions &amp; 1:1 Neighbor Snap</h3>
+          <h3 class="lang-bg">Верижно котиране и 1:1 прилепване</h3>
+          <p class="lang-en">Chain continuous dimensions from either end (←/→), choose from 5 terminator styles (3 ticks, dot, arrows), and snap flush 1:1 onto existing parallel dimensions with zero gap.</p>
+          <p class="lang-bg">Верижно котиране от двата края (←/→), 5 стила засечки (3 черти, кръгче, стрелки) и магнитно 1:1 прилепване към съседни коти без луфт.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-badge">LIVE DRAW &amp; HATCH</span>
+          <h3 class="lang-en">Mobile 2D Editor with Live Color &amp; mm</h3>
+          <h3 class="lang-bg">Мобилен 2D редактор с жив цвят и mm</h3>
+          <p class="lang-en">Draw lines, circles, rectangles, arrows, hatches, text, and markup boxes with live Color &amp; Lineweight (mm) selection, auto-unhide for hidden layers, Move, Copy, Rotate, Trim, and Wipeout.</p>
+          <p class="lang-bg">Линии, кръгове, правоъгълници, стрелки, щриховки, текстове и бележки с избор на цвят и дебелина (mm) в реално време, авто-откриване на скрит слой, Move, Copy, Rotate и Trim.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-badge">VECTOR PDF PLOTTER</span>
+          <h3 class="lang-en">A4–A0 Sheets, Rolls &amp; DWGLens_* Real Colors</h3>
+          <h3 class="lang-bg">Векторен PDF плотер и DWGLens_* цветове</h3>
+          <p class="lang-en">Export crisp vector PDFs on A4–A0 or plotter rolls (24", 36", 42") with CTB Monochrome or Black + Accent modes while keeping all DWGLens_* markup layers in their real assigned colors.</p>
+          <p class="lang-bg">Векторен PDF за листове A4–A0 и плотерни ролки (24", 36", 42") с CTB Монохром или Черно + Акцент и общ превключвател за реалните цветове на всички DWGLens_* слоеве.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-badge">SMART LAYERS</span>
+          <h3 class="lang-en">Auto-Routing Layers &amp; 1-Tap Printer Unfreeze</h3>
+          <h3 class="lang-bg">Умни слоеве и 1-клик размразяване</h3>
+          <p class="lang-en">Manage Off, Frozen, and No-Plot layers cleanly, unfreeze directly via the printer icon, and keep edits organized automatically on dedicated smart layers:</p>
+          <p class="lang-bg">Управлявайте изключени, замразени и No-Plot слоеве, размразявайте с 1 клик през принтера и дръжте редакциите подредени в отделни слоеве:</p>
+          <div class="layer-pills">
+            <span class="layer-pill">DWGLens_Draw</span>
+            <span class="layer-pill">DWGLens_Dim</span>
+            <span class="layer-pill">DWGLens_Hatch</span>
+            <span class="layer-pill">DWGLens_Text</span>
+            <span class="layer-pill">DWGLens_Gemini</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="card-badge">OPEN WORKFLOW</span>
+          <h3 class="lang-en">Zero Subscriptions · LibreCAD &amp; Client Friendly</h3>
+          <h3 class="lang-bg">Без абонаменти · LibreCAD и работа с клиенти</h3>
+          <p class="lang-en">Save standard .DXF files that open directly in LibreCAD and desktop CAD. Share plans with clients or students so anyone can inspect a drawing and add a simple revision note for free.</p>
+          <p class="lang-bg">Записвайте стандартни .DXF файлове за LibreCAD и настолни CAD програми. Изпращайте планове на клиенти или студенти, за да ги отварят и коментират без скъп софтуер.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="section-head">
+        <div class="section-eyebrow">FAQ · DIRECT ANSWERS</div>
+        <h2 class="lang-en">Frequently Asked Questions</h2>
+        <h2 class="lang-bg">Често задавани въпроси</h2>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>
+            <span class="lang-en">How can I open a DWG file and analyze it with Google Gemini?</span>
+            <span class="lang-bg">Как да отворя DWG файл и да го анализирам с Google Gemini?</span>
+          </summary>
+          <p class="lang-en">Standard AI chat windows cannot read raw binary .DWG files directly. Open your .DWG or .DXF drawing locally in DWGLens, hide unnecessary layers, frame the exact zone you want checked, and export a Gemini Report (.PDF) or structured .TXT package. Upload that file to Google Gemini to ask specific engineering, layout, or quantity (BOQ) questions.</p>
+          <p class="lang-bg">Стандартните ИИ чатове не четат директно бинарни .DWG файлове. Отворете чертежа локално в DWGLens, скрийте излишните слоеве, оградете точната зона и изнесете Gemini Report (.PDF) или структуриран .TXT файл. Качете го в Google Gemini и задайте конкретния си въпрос по проекта или количествата.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="lang-en">Can Google Gemini draw back onto my DWG or DXF blueprint?</span>
+            <span class="lang-bg">Може ли Google Gemini да чертае обратно върху моя DWG или DXF чертеж?</span>
+          </summary>
+          <p class="lang-en">Yes. Using the built-in Gemini In portal, paste Gemini's structured reply or load a .TXT patch directly into DWGLens. New lines, polylines, notes, and callouts are drawn onto a separate DWGLens_Gemini layer with live preview and Undo, ready to save as .DXF or print to PDF.</p>
+          <p class="lang-bg">Да. През вградения портал Gemini In можете да поставите структурирания отговор от Gemini или да заредите .TXT файл. Новите линии, полилинии и бележки се изчертават в отделен слой DWGLens_Gemini с жив преглед и Undo, готови за запис в .DXF или печат в PDF.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="lang-en">Is DWGLens free, or does it require a CAD subscription?</span>
+            <span class="lang-bg">Безплатен ли е DWGLens или изисква месечен абонамент?</span>
+          </summary>
+          <p class="lang-en">DWGLens is completely free with no subscriptions, no paywalls, and no account registration. Every tool — viewing, 2D editing, OSNAP, Multi-Dimension, layer management, vector PDF plotting, and the Gemini Portal — is unlocked from the start, supported only by one small top banner.</p>
+          <p class="lang-bg">DWGLens е напълно безплатен — без абонаменти, без заключени функции и без регистрация. Всички инструменти за преглед, 2D редакция, OSNAP, котиране, слоеве, векторен PDF и Gemini порталът са отключени веднага, само с един малък горен банер.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="lang-en">Does DWGLens work with LibreCAD and other desktop CAD programs?</span>
+            <span class="lang-bg">Работи ли DWGLens с LibreCAD и други настолни CAD програми?</span>
+          </summary>
+          <p class="lang-en">Yes. DWGLens reads binary .DWG and .DXF files and saves your edits as clean, standard .DXF files (or 1-tap .ZIP archives) preserving layers, colors, lineweights, and layouts. They open cleanly in LibreCAD and any standard desktop CAD software.</p>
+          <p class="lang-bg">Да. DWGLens отваря бинарни .DWG и .DXF чертежи и записва редакциите като стандартни .DXF файлове (или .ZIP архиви с 1 клик), запазвайки слоевете, цветовете и дебелините. Те се отварят чисто в LibreCAD и във всяка настолна CAD програма.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="lang-en">Can clients or students without CAD experience use DWGLens?</span>
+            <span class="lang-bg">Могат ли клиенти или студенти без опит с CAD да ползват DWGLens?</span>
+          </summary>
+          <p class="lang-en">Yes. Engineers can send a .DWG or .DXF file to a client or student who can open it on Android for free, measure spaces, add a simple text note or markup box (such as a room or bathroom change request), and return a clean PDF or DXF without installing heavy paid software.</p>
+          <p class="lang-bg">Да. Проектантът може да изпрати .DWG или .DXF файл на клиент или студент, който да го отвори безплатно на телефона си, да измери помещение, да сложи проста бележка (например за промяна в баня или разпределение) и да го върне като лек PDF или DXF без тежки платени програми.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="lang-en">Does DWGLens upload my confidential blueprints to the cloud?</span>
+            <span class="lang-bg">Качва ли DWGLens моите чертежи в облака?</span>
+          </summary>
+          <p class="lang-en">No. All .DWG and .DXF parsing, editing, and PDF rendering runs 100% locally on your Android device and works offline. Your files never leave your device unless you explicitly choose to share or export them.</p>
+          <p class="lang-bg">Не. Цялата обработка, редакция и генериране на PDF се извършват 100% локално на устройството и работят офлайн. Чертежите не напускат телефона ви, освен ако вие сами не решите да споделите експортиран файл.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 DWGLens · Package <code style="font-family:var(--font-mono);color:#34D399;">com.dwglens.app</code></div>
+      <div class="footer-links">
+        <a href="https://capitantitaniumneo.github.io/">Portal Home</a>
+        <a href="https://capitantitaniumneo.github.io/#privacy-policy">Privacy Policy</a>
+        <a href="https://play.google.com/store/apps/details?id=com.dwglens.app" target="_blank" rel="noopener noreferrer">Google Play</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      document.body.setAttribute('data-lang', lang);
+      document.documentElement.lang = lang;
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-bg').classList.toggle('active', lang === 'bg');
+    }
+  </script>
+</body>
+</html>
