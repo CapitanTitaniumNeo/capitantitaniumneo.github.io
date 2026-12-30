@@ -406,10 +406,10 @@
       letter-spacing: -0.01em;
     }
 
-    /* 3 Video Demos Grid */
+    /* 4 Video Demos Grid (2x2 on desktop) */
     .demos-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 16px;
     }
 
@@ -452,6 +452,12 @@
       background: rgba(245, 158, 11, 0.14);
       color: #FBBF24;
       border-color: rgba(245, 158, 11, 0.4);
+    }
+
+    .demo-tag.cyan {
+      background: rgba(6, 182, 212, 0.14);
+      color: var(--cyan);
+      border-color: rgba(6, 182, 212, 0.42);
     }
 
     .demo-tag.violet {
@@ -677,6 +683,10 @@
     body[data-lang="en"] .lang-bg { display: none !important; }
     body[data-lang="bg"] .lang-en { display: none !important; }
 
+    @media (max-width: 720px) {
+      .demos-grid { grid-template-columns: 1fr; }
+    }
+
     @media (max-width: 600px) {
       .hero { padding: 36px 0 24px; }
       .topbar-inner { height: 58px; }
@@ -748,8 +758,8 @@
           <span class="lang-bg">Изтегли безплатно от Google Play</span>
         </a>
         <a class="btn btn-secondary" href="#demos">
-          <span class="lang-en">▶ Watch 3 Real Demos (20s)</span>
-          <span class="lang-bg">▶ Гледай 3 реални демо клипа</span>
+          <span class="lang-en">▶ Watch 4 Real Demos (20s)</span>
+          <span class="lang-bg">▶ Гледай 4 реални демо клипа</span>
         </a>
         <a class="btn btn-secondary" href="#faq">
           <span class="lang-en">FAQ</span>
@@ -765,15 +775,31 @@
       </div>
     </section>
 
-    <!-- 3 REAL VIDEO DEMOS FROM @DWGLENS CHANNEL -->
+    <!-- 4 REAL VIDEO DEMOS FROM @DWGLENS CHANNEL -->
     <section id="demos">
       <div class="section-head">
         <div class="section-eyebrow">REAL ANDROID DEMOS · @DWGLENS YOUTUBE CHANNEL</div>
-        <h2 class="lang-en">See DWGLens in Action — 3 Real Workflows in 20 Seconds</h2>
-        <h2 class="lang-bg">Вижте DWGLens в действие — 3 реални процеса за 20 секунди</h2>
+        <h2 class="lang-en">See DWGLens in Action — 4 Real Workflows in 20 Seconds</h2>
+        <h2 class="lang-bg">Вижте DWGLens в действие — 4 реални процеса за 20 секунди</h2>
       </div>
 
       <div class="demos-grid">
+        <article class="demo-card">
+          <div>
+            <div class="demo-meta">
+              <span class="demo-tag cyan">2D PLAN ➔ 3D HOUSE</span>
+              <span class="demo-dur">20s · Android</span>
+            </div>
+            <h3 class="lang-en">Turn an Old 2D House Plan into a Full 3D Model</h3>
+            <h3 class="lang-bg">От стар 2D план на къща до пълен 3D модел</h3>
+            <p class="lang-en">Open an old 2D house plan locally on your phone, send it via Gemini Out, and generate a full 3D house model in under 20 seconds with Google Gemini AI and Gemini In — ready to orbit in 3D and save in open .OBJ format.</p>
+            <p class="lang-bg">Отворете стар 2D план на къща локално на телефона, изпратете го през Gemini Out и го превърнете в пълен 3D модел за под 20 секунди с Google Gemini AI и Gemini In — готов за 3D оглед и запис в отворен .OBJ формат.</p>
+          </div>
+          <a class="btn btn-primary btn-sm" href="https://youtube.com/shorts/sL4LZbKeZ3U" target="_blank" rel="noopener noreferrer">
+            <span class="lang-en">▶ Watch 2D-to-3D Demo</span>
+            <span class="lang-bg">▶ Гледай 2D ➔ 3D видео</span>
+          </a>
+        </article>
         <article class="demo-card">
           <div>
             <div class="demo-meta">
@@ -894,6 +920,7 @@
           <h3 class="lang-bg">2D Напасване (Auto-Fit), 3D пачове и Снимка ➔ CAD</h3>
           <p class="lang-en">Build 3D models from 2D floor plans, turn facade photos into 2D CAD, or rebuild blueprints with strict 1:1 unit lock. Smart 2D Auto-Fit detects scale or offset mismatches and offers 1-tap Apply · Fit or raw 1:1 right in the pinned Gemini In bar.</p>
           <p class="lang-bg">Генерирайте 3D модели от 2D планове, превръщайте снимки в 2D CAD или пречертавайте планове с 1:1 заключване на единиците. Умното 2D Напасване засича разлика в мащаба или отместването и предлага 1 клик Приложи · Напасни или 1:1.</p>
+          <a class="card-link" href="https://youtube.com/shorts/sL4LZbKeZ3U" target="_blank" rel="noopener noreferrer">▶ 2D ➔ 3D House</a> &nbsp;·&nbsp;
           <a class="card-link" href="https://youtube.com/shorts/xvG_ZNRRHvM" target="_blank" rel="noopener noreferrer">▶ Photo-to-CAD</a> &nbsp;·&nbsp;
           <a class="card-link" href="https://youtube.com/shorts/2S1VCKKgbI0" target="_blank" rel="noopener noreferrer">▶ House Rebuild</a>
         </article>
