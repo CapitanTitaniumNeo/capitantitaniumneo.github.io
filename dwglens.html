@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DWGLens — Free 3D &amp; 2D CAD Editor (RVT, DWG, DXF, STL, OBJ, GLB) + Google Gemini Portal</title>
-  <meta name="description" content="Open 3D Revit (.RVT), .DWG, .DXF, .STL, .OBJ, .GLB, .DAE &amp; .PLY files 100% locally on Android. Slice 3D models live into editable 2D DXF, turn facade photos into 2D CAD, rebuild house blueprints with Google Gemini (Gemini Out → Gemini In), edit with OSNAP/OTRACK, and plot Vector PDFs — free, with zero subscriptions." />
+  <title>DWGLens — Free 3D &amp; 2D CAD Editor (RVT, DWG, DXF, OBJ, STL, GLB) + Google Gemini Portal</title>
+  <meta name="description" content="Open 3D Revit (.RVT), .DWG, .DXF, .OBJ, .STL, .GLB, .DAE &amp; .PLY files 100% locally on Android. Slice 3D models live into canonical 2D DXF, generate 3D models from 2D plans, edit in 2D &amp; 3D (.DXF / .OBJ), auto-fit Gemini In patches in 1 tap, and plot Vector PDFs — free, with zero subscriptions." />
   <meta name="theme-color" content="#070B14" />
   <link rel="canonical" href="https://capitantitaniumneo.github.io/dwglens.html" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="DWGLens — Free 3D &amp; 2D CAD Editor (RVT, DWG, DXF) + Google Gemini Portal" />
-  <meta property="og:description" content="100% local 3D BIM &amp; 2D CAD editor for Android: native .RVT, .DWG, .DXF &amp; 3D meshes, Live 3D Z-Slice to 2D DXF, Photo-to-CAD, Blueprint Rebuild via Two-Way Gemini Portal, OSNAP/OTRACK, and Vector PDF plotting." />
+  <meta property="og:title" content="DWGLens — Free 3D &amp; 2D CAD Editor (RVT, DWG, DXF, OBJ) + Google Gemini Portal" />
+  <meta property="og:description" content="100% local 3D BIM &amp; 2D CAD editor for Android: native .RVT, .DWG, .DXF &amp; 3D meshes, 2D ↔ 3D bridge (.DXF / .OBJ), Two-Way 2D &amp; 3D Gemini Portal with Smart 2D Auto-Fit, OSNAP/OTRACK, XREF insert, and Vector PDF plotting." />
   <meta property="og:url" content="https://capitantitaniumneo.github.io/dwglens.html" />
 
   <script type="application/ld+json">
@@ -30,19 +30,20 @@
         "downloadUrl": "https://play.google.com/store/apps/details?id=com.dwglens.app",
         "url": "https://capitantitaniumneo.github.io/dwglens.html",
         "inLanguage": "en",
-        "description": "Free standalone Android 3D BIM and 2D CAD viewer and editor supporting native .RVT, .DWG, .DXF, .STL, .OBJ, .GLB, .DAE, and .PLY files 100% locally offline. Features Live 3D Z-Slice directly to editable 2D .DXF, Photo-to-2D CAD elevations, Blueprint Rebuild via Two-Way Google Gemini Portal (Gemini Out and Gemini In), OSNAP/OTRACK, Multi-Dimension, smart layers, and Vector PDF plotting.",
+        "description": "Free standalone Android 3D BIM and 2D CAD viewer and editor supporting native .RVT, .DWG, .DXF, .OBJ, .STL, .GLB, .DAE, and .PLY files 100% locally offline. Features universal 2D ↔ 3D section slicing (Z/X/Y onto canonical 2D XY plane), 3D Editor with .OBJ/.OBJ-ZIP export, Two-Way 2D & 3D Google Gemini Portal with Smart 2D Auto-Fit (Apply · Fit + 1:1) and strict 1:1 coordinate lock, Photo-to-2D CAD elevations, XREF insert, OSNAP/OTRACK, Multi-Dimension, and Vector PDF plotting.",
         "featureList": [
-          "100% local 3D & 2D CAD reading: native .RVT, .DWG, .DXF, .STL, .OBJ, .GLB, .DAE, and .PLY with zero cloud uploads",
-          "Live 3D Z-Slice to Editable 2D .DXF: cut 3D BIM/Revit models at any elevation and export real 2D floor plans on mobile",
-          "Photo-to-2D CAD Elevation workflow: turn facade photos into editable 2D CAD drawings with hatches, layers, and dimensions via Gemini In",
-          "Blueprint Rebuild & Revisions: select any drawing zone (Gemini Out) and rebuild floor plans & elevations step-by-step while keeping structural axes",
-          "Two-Way Google Gemini Portal V2 (Gemini Out Vector PDF + coordinate reports and Gemini In live drawing patches)",
-          "Auto-routing smart layers: DWGLens_Draw, DWGLens_Hatch, DWGLens_Text, DWGLens_Comment, DWGLens_Dim, DWGLens_Area, DWGLens_Mask",
-          "Mobile 2D CAD Editor: Line (6 linetypes), Circle, Rectangle, Arrow, Hatch (5 patterns), Text, Markup, Move, Copy, Rotate, Explode, Match Brush, Trim, Extend, Offset, Wipeout",
-          "OSNAP (including Dimension endpoints) + dotted OTRACK orthogonal tracking + 2.3x Touch Loupe",
+          "100% local 3D & 2D CAD reading: native .RVT, .DWG, .DXF, .OBJ, .STL, .GLB, .DAE, and .PLY with zero cloud uploads",
+          "Universal 2D ↔ 3D CAD Bridge: slice 3D BIM/Revit/mesh models along Z/X/Y onto the canonical 2D XY plane for 1:1 editable .DXF plans, and project 2D edits back to 3D .OBJ",
+          "3D Editor & .OBJ / .OBJ-ZIP Export: 3D Ruler, 3D Line, Axis-Locked Move (X/Y/Z), 3D Layer Delete, Z↑/Y↑ toggle, and 1:1 color/unit export",
+          "Two-Way 2D & 3D Google Gemini Portal (Gemini Out 2D/3D PDF reports with strict 1:1 coordinate & unit lock + Gemini In 2D & 3D live patches)",
+          "Smart 2D Auto-Fit in Gemini In: automatically detects scale or offset mismatches and fits incoming 2D patches onto the open drawing in 1 tap (Apply · Fit or raw 1:1)",
+          "Photo-to-2D CAD Elevation & Blueprint Rebuild workflows via Gemini In",
+          "Auto-routing smart 2D & 3D layers: DWGLens_Draw, DWGLens_Hatch, DWGLens_Text, DWGLens_Comment, DWGLens_Dim, DWGLens_Area, DWGLens_Mask, DWGLens_3D_Walls, DWGLens_3D_Slabs, DWGLens_3D_Draw",
+          "Mobile 2D CAD Editor: Line (6 linetypes), Circle, Rectangle, Arrow, Hatch (5 patterns), Text, Markup, Move, Copy, Rotate, Smart Align & Scale, Explode, Match Brush, Trim, Extend, Offset, Wipeout, XREF .DWG/.DXF Insert",
+          "OSNAP (including Dimension endpoints) + dotted OTRACK orthogonal tracking + 2.3x Touch Loupe + expanded 0.0005x–200000x 2D zoom",
           "Multi-Dimension continuous chain mode with 5 terminator styles and 1:1 neighbor alignment",
-          "Vector PDF Plotter (A4-A0, plotter rolls, CTB Monochrome/Black+Accent with DWGLens_* real colors) & PNG export",
-          "Standard .DXF export compatible with LibreCAD and desktop CAD",
+          "Vector PDF Plotter (A4-A0, 600/900mm plotter rolls, interactive Paper Space Viewports, CTB Monochrome/Black+Accent) & PNG export",
+          "Standard .DXF and .OBJ export compatible with LibreCAD, Blender, Revit, and desktop CAD",
           "78 languages with full RTL support"
         ]
       },
@@ -54,7 +55,15 @@
             "name": "Can DWGLens open 3D Revit (.RVT) files and slice them into 2D DXF on Android?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. DWGLens opens native 3D .RVT models (along with .STL, .OBJ, .GLB, .DAE, and .PLY) 100% locally on your Android device without uploading files to any cloud server. You can use the Live 3D Z-Slice tool to cut the building at any elevation and export an instant, editable 2D .DXF floor plan."
+              "text": "Yes. DWGLens opens native 3D .RVT models (along with .OBJ, .STL, .GLB, .DAE, and .PLY) 100% locally on your Android device without uploading files to any cloud server. You can slice the building along Z, X, or Y onto the canonical 2D XY plane and export an instant, editable 2D .DXF floor plan or elevation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I generate 3D models from 2D plans or auto-fit mismatched 2D patches in Gemini In?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Gemini In supports both 2D patches and 3D patches (DWGLENS_3D_PATCH_V1) to build 3D walls, slabs, and lines directly from 2D plans or 3D volume reports, and save them as standard .OBJ files. For 2D patches, Smart 2D Auto-Fit automatically detects scale or coordinate offset mismatches and offers a 1-tap Apply · Fit button alongside raw 1:1 placement."
             }
           },
           {
@@ -70,7 +79,7 @@
             "name": "How can I analyze or rebuild an existing DWG/DXF drawing with Google Gemini?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Open your .DWG, .DXF, or sliced 3D .RVT plan locally in DWGLens, hide unnecessary layers, mark the exact zone you want checked, and tap Gemini Out to export a combined Gemini PDF Report with X/Y coordinate rulers and spatial geometry. Upload it to Google Gemini to analyze quantities (BOQ) or rebuild floor plans and elevations while preserving axes and load-bearing walls, then apply the returned patches via Gemini In."
+              "text": "Open your .DWG, .DXF, or sliced 3D .RVT plan locally in DWGLens, hide unnecessary layers, mark the exact zone you want checked, and tap Gemini Out to export a combined Gemini PDF Report with X/Y coordinate rulers, strict 1:1 coordinate lock, and spatial geometry. Upload it to Google Gemini to analyze quantities (BOQ) or rebuild floor plans and elevations while preserving axes and load-bearing walls, then apply the returned patches via Gemini In."
             }
           },
           {
@@ -78,7 +87,7 @@
             "name": "Is DWGLens free, or does it require a CAD subscription?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "DWGLens is completely free with no subscriptions, no paywalls, and no account registration required. All 3D viewing, Live Z-Slicing, 2D editing, OSNAP, Multi-Dimension, layer management, vector PDF plotting, and Gemini Portal tools are unlocked immediately. The app is supported only by a single small top banner."
+              "text": "DWGLens is completely free with no subscriptions, no paywalls, and no account registration required. All 3D viewing, Live Z/X/Y Slicing, 2D & 3D editing, OSNAP, Multi-Dimension, XREF insert, layer management, vector PDF plotting, and Gemini Portal tools are unlocked immediately. The app is supported only by a single small top banner."
             }
           },
           {
@@ -86,7 +95,7 @@
             "name": "Does DWGLens work with LibreCAD and other desktop CAD software?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. DWGLens opens binary .DWG, .DXF, and 3D .RVT files and saves 2D edits and 3D slices as standard .DXF files preserving layers, colors, lineweights, and print layouts. These .DXF files open cleanly in LibreCAD and any standard desktop CAD program without requiring expensive subscriptions."
+              "text": "Yes. DWGLens opens binary .DWG, .DXF, and 3D .RVT/.OBJ models and saves 2D edits and 3D slices as standard .DXF files (preserving layers, colors, lineweights, and print layouts) and 3D edits as standard .OBJ/.OBJ-ZIP files. They open cleanly in LibreCAD, Blender, and any standard desktop CAD program."
             }
           },
           {
@@ -298,7 +307,7 @@
     .hero p.lead {
       font-size: 1.05rem;
       color: var(--text-muted);
-      max-width: 730px;
+      max-width: 750px;
       margin: 0 auto 28px;
     }
 
@@ -709,7 +718,7 @@
     <section class="hero">
       <div class="portal-pill">
         <span class="dot"></span>
-        <span>3D BIM Z-Slice ➔ 2D DXF · Photo-to-CAD · Gemini Out ➔ Gemini In</span>
+        <span>2D ↔ 3D Bridge (.DXF / .OBJ) · 2D Auto-Fit · Gemini Out ➔ Gemini In</span>
       </div>
 
       <h1 class="lang-en">Free <span class="accent">3D &amp; 2D CAD Editor</span> Built for Google Gemini</h1>
@@ -719,18 +728,18 @@
         <span class="fmt-chip primary">.RVT</span>
         <span class="fmt-chip primary">.DWG</span>
         <span class="fmt-chip primary">.DXF</span>
+        <span class="fmt-chip primary">.OBJ</span>
         <span class="fmt-chip">.STL</span>
-        <span class="fmt-chip">.OBJ</span>
         <span class="fmt-chip">.GLB</span>
         <span class="fmt-chip">.DAE</span>
         <span class="fmt-chip">.PLY</span>
       </div>
 
       <p class="lead lang-en">
-        Open native 3D Revit (.RVT), binary .DWG, .DXF, and 3D mesh models 100% locally on Android. Slice 3D buildings live into editable 2D .DXF floor plans, turn facade photos into 2D CAD elevations, rebuild blueprints with Google Gemini, and plot Vector PDFs — with zero subscriptions.
+        Open native 3D Revit (.RVT), binary .DWG, .DXF, and 3D mesh models 100% locally on Android. Slice 3D buildings along Z/X/Y onto the canonical 2D XY plane, edit in 2D &amp; 3D (.DXF / .OBJ), generate 3D models from 2D plans, auto-fit Gemini In patches in 1 tap, and plot Vector PDFs — with zero subscriptions.
       </p>
       <p class="lead lang-bg">
-        Отваряйте реални 3D Revit (.RVT), .DWG, .DXF и 3D модели 100% локално на Android. Правете жив 3D разрез по ос Z директно в редактируем 2D .DXF план, превръщайте снимки на фасади в 2D CAD, пречертавайте планове с Google Gemini и печатайте векторни PDF листове — без абонаменти.
+        Отваряйте реални 3D Revit (.RVT), .DWG, .DXF и 3D модели 100% локално на Android. Правете живи 3D разрези по Z/X/Y директно в стандартната 2D XY равнина, редактирайте в 2D и 3D (.DXF / .OBJ), генерирайте 3D модели от 2D планове, напасвайте Gemini In пачове с 1 клик и печатайте векторни PDF листове — без абонаменти.
       </p>
 
       <div class="cta-row">
@@ -751,7 +760,7 @@
       <div class="status-strip">
         <span class="status-chip"><strong>100% Local</strong> · No Cloud Upload</span>
         <span class="status-chip"><strong>$0</strong> · Zero Subscriptions</span>
-        <span class="status-chip"><strong>3D Z-Slice</strong> · Instant 2D .DXF</span>
+        <span class="status-chip"><strong>2D ↔ 3D</strong> · .DXF &amp; .OBJ</span>
         <span class="status-chip"><strong>78</strong> Languages + RTL</span>
       </div>
     </section>
@@ -821,7 +830,7 @@
     <!-- HOW IT WORKS: 4 STEPS -->
     <section id="workflow">
       <div class="section-head">
-        <div class="section-eyebrow">TWO-WAY WORKFLOW · MODEL SPACE &amp; PLOTVIEW</div>
+        <div class="section-eyebrow">TWO-WAY WORKFLOW · 2D MODEL SPACE, PLOTVIEW &amp; 3D</div>
         <h2 class="lang-en">How DWGLens Connects 3D Models, Photos &amp; Blueprints with Google Gemini</h2>
         <h2 class="lang-bg">Как DWGLens свързва 3D модели, снимки и чертежи с Google Gemini</h2>
       </div>
@@ -831,32 +840,32 @@
           <span class="step-num">01 · OPEN LOCAL</span>
           <h3 class="lang-en">Open 3D .RVT, .DWG, .DXF &amp; Meshes</h3>
           <h3 class="lang-bg">Отворете 3D .RVT, .DWG, .DXF и 3D</h3>
-          <p class="lang-en">Load native 3D Revit (.RVT), binary .DWG/.DXF (Model Space &amp; Print Layouts), and .STL/.OBJ/.GLB/.DAE/.PLY models straight from your phone offline.</p>
-          <p class="lang-bg">Зареждайте 3D Revit (.RVT), бинарни .DWG/.DXF (Model Space и Print Layouts) и .STL/.OBJ/.GLB/.DAE/.PLY модели директно от телефона офлайн.</p>
+          <p class="lang-en">Load native 3D Revit (.RVT), binary .DWG/.DXF (Model Space &amp; Print Layouts), and .OBJ/.STL/.GLB/.DAE/.PLY models straight from your phone offline.</p>
+          <p class="lang-bg">Зареждайте 3D Revit (.RVT), бинарни .DWG/.DXF (Model Space и Print Layouts) и .OBJ/.STL/.GLB/.DAE/.PLY модели директно от телефона офлайн.</p>
         </div>
 
         <div class="step-card">
-          <span class="step-num amber">02 · LIVE Z-SLICE</span>
-          <h3 class="lang-en">Slice 3D Model ➔ Editable 2D .DXF</h3>
-          <h3 class="lang-bg">3D разрез по Z ➔ Редактируем 2D .DXF</h3>
-          <p class="lang-en">Slide the live 3D section plane to any floor elevation (e.g., 1.50 m) and convert the cut directly into a real, clean 2D .DXF drawing with walls, columns, and rooms.</p>
-          <p class="lang-bg">Плъзнете живата 3D равнина на желаната кота (напр. 1.50 м) и запишете разреза директно като истински 2D .DXF чертеж със стени, колони и помещения.</p>
+          <span class="step-num amber">02 · LIVE 3D SLICE</span>
+          <h3 class="lang-en">Slice 3D (Z/X/Y) ➔ Canonical 2D .DXF</h3>
+          <h3 class="lang-bg">3D разрез (Z/X/Y) ➔ 2D .DXF план</h3>
+          <p class="lang-en">Cut any 3D model along Z, X, or Y with live view depth (0 / 1.5 m / 3 m) and project cleanly onto the standard 2D XY plane for 1:1 editing or .OBJ write-back.</p>
+          <p class="lang-bg">Режете всеки 3D модел по Z, X или Y с жива дълбочина (0 / 1.5 м / 3 м) и проектирайте чисто в стандартната 2D XY равнина за 1:1 редакция или запис в .OBJ.</p>
         </div>
 
         <div class="step-card">
           <span class="step-num">03 · GEMINI OUT</span>
-          <h3 class="lang-en">Frame Zone &amp; Export Smart Report</h3>
-          <h3 class="lang-bg">Оградете зона и изнесете PDF доклад</h3>
-          <p class="lang-en">Hide noisy layers, frame any area, and export a combined Gemini PDF Report with X/Y coordinate rulers, spatial geometry, texts, blocks, and quantities (BOQ).</p>
-          <p class="lang-bg">Скрийте излишните слоеве, оградете зона и изнесете комбиниран Gemini PDF доклад с X/Y координатна скала, геометрия, текстове, блокове и количества (КСС).</p>
+          <h3 class="lang-en">Frame 2D Zone or 3D Volume</h3>
+          <h3 class="lang-bg">Оградете 2D зона или 3D обем</h3>
+          <p class="lang-en">Hide noisy layers, frame any 2D zone or 3D volume, and export a combined Gemini PDF Report with X/Y coordinate rulers, strict 1:1 unit lock, Z-levels, and BOQ quantities.</p>
+          <p class="lang-bg">Скрийте излишните слоеве, оградете 2D зона или 3D обем и изнесете комбиниран Gemini PDF доклад с X/Y скала, строго 1:1 заключване на единиците, Z-коти и количества (КСС).</p>
         </div>
 
         <div class="step-card">
           <span class="step-num">04 · GEMINI IN</span>
-          <h3 class="lang-en">Draw Back &amp; Plot Vector PDF</h3>
-          <h3 class="lang-bg">Начертайте обратно и експортирайте PDF</h3>
-          <p class="lang-en">Paste Gemini's patch or load a .TXT file to add furniture, elevations, axes, dimensions, hatches, and title blocks onto smart DWGLens_* layers — then save .DXF or plot Vector PDF.</p>
-          <p class="lang-bg">Поставете отговора на Gemini или заредете .TXT файл, за да нанесете обзавеждане, фасади, оси, коти, щриховки и антетки в умни DWGLens_* слоеве — и запишете .DXF или векторен PDF.</p>
+          <h3 class="lang-en">Apply 2D/3D Patches &amp; Auto-Fit</h3>
+          <h3 class="lang-bg">Приложете 2D/3D пачове с Auto-Fit</h3>
+          <p class="lang-en">Paste Gemini's 2D or 3D patch (or Load .TXT) with 1-tap Smart 2D Auto-Fit (Apply · Fit or raw 1:1) onto smart DWGLens_* layers — then save .DXF, .OBJ, or plot Vector PDF.</p>
+          <p class="lang-bg">Поставете 2D или 3D пача от Gemini (или .TXT файл) с 1 клик 2D Напасване (Приложи · Напасни или 1:1) в умни DWGLens_* слоеве — и запишете .DXF, .OBJ или векторен PDF.</p>
         </div>
       </div>
     </section>
@@ -871,30 +880,30 @@
 
       <div class="features-grid">
         <article class="card">
-          <span class="card-badge new">3D BIM &amp; LIVE Z-SLICE</span>
-          <h3 class="lang-en">Native 3D Viewer &amp; Live Z-Cut to 2D DXF</h3>
-          <h3 class="lang-bg">3D BIM преглед и жив разрез по Z към 2D DXF</h3>
-          <p class="lang-en">Orbit, inspect, and section native .RVT, .STL, .OBJ, .GLB, .DAE, and .PLY models locally on mobile. Turn any 3D horizontal cut into an editable 2D .DXF plan with one tap.</p>
-          <p class="lang-bg">Разглеждайте и режете .RVT, .STL, .OBJ, .GLB, .DAE и .PLY модели локално на телефона. Превърнете всяко 3D сечение в редактируем 2D .DXF план с един клик.</p>
+          <span class="card-badge new">2D ↔ 3D BRIDGE &amp; .OBJ</span>
+          <h3 class="lang-en">3D BIM Viewer, 3D Editor &amp; Canonical XY Slices</h3>
+          <h3 class="lang-bg">3D BIM преглед, 3D редактор и .OBJ експорт</h3>
+          <p class="lang-en">Orbit, walk, and section .RVT, .OBJ, .STL, .GLB, .DAE, and .PLY models locally. Every Z/X/Y cut projects onto the canonical 2D XY plane, while the built-in 3D Editor (3D Ruler, Line, Move, Layer Delete, Z↑/Y↑) saves clean 1:1 .OBJ / .OBJ-ZIP files.</p>
+          <p class="lang-bg">Оглед, разходка и разрези на .RVT, .OBJ, .STL, .GLB, .DAE и .PLY локално. Всеки Z/X/Y разрез влиза 1:1 в 2D XY равнината, а 3D редакторът (3D линия, местене, изтриване на слоеве, Z↑/Y↑) записва чисти .OBJ / .OBJ-ZIP файлове.</p>
           <a class="card-link" href="https://youtube.com/shorts/ZnQpz4iAj_o" target="_blank" rel="noopener noreferrer">▶ Demo: 3D .RVT ➔ 2D Plan</a>
         </article>
 
         <article class="card">
-          <span class="card-badge new">PHOTO-TO-CAD &amp; REBUILD</span>
-          <h3 class="lang-en">Gemini Portal V2: Photos, Revisions &amp; Hatches</h3>
-          <h3 class="lang-bg">Gemini Portal V2: Снимки, пречертаване и щриховки</h3>
-          <p class="lang-en">Turn facade photos into 2D CAD elevations or rebuild existing blueprints while keeping axes intact. Supports ADD_HATCH (GRID, DIAG, SOLID), Model Space &amp; PlotView Layouts, and 1-tap Load .TXT patches.</p>
-          <p class="lang-bg">Превръщайте снимки на фасади в 2D CAD или пречертавайте съществуващи планове при запазени оси. Поддържа ADD_HATCH (GRID, DIAG, SOLID), Model Space и PlotView, и зареждане на .TXT пачове.</p>
+          <span class="card-badge new">2D &amp; 3D GEMINI PORTAL</span>
+          <h3 class="lang-en">Smart 2D Auto-Fit, 3D Patches &amp; Photo-to-CAD</h3>
+          <h3 class="lang-bg">2D Напасване (Auto-Fit), 3D пачове и Снимка ➔ CAD</h3>
+          <p class="lang-en">Build 3D models from 2D floor plans, turn facade photos into 2D CAD, or rebuild blueprints with strict 1:1 unit lock. Smart 2D Auto-Fit detects scale or offset mismatches and offers 1-tap Apply · Fit or raw 1:1 right in the pinned Gemini In bar.</p>
+          <p class="lang-bg">Генерирайте 3D модели от 2D планове, превръщайте снимки в 2D CAD или пречертавайте планове с 1:1 заключване на единиците. Умното 2D Напасване засича разлика в мащаба или отместването и предлага 1 клик Приложи · Напасни или 1:1.</p>
           <a class="card-link" href="https://youtube.com/shorts/xvG_ZNRRHvM" target="_blank" rel="noopener noreferrer">▶ Photo-to-CAD</a> &nbsp;·&nbsp;
           <a class="card-link" href="https://youtube.com/shorts/2S1VCKKgbI0" target="_blank" rel="noopener noreferrer">▶ House Rebuild</a>
         </article>
 
         <article class="card">
-          <span class="card-badge">OSNAP + OTRACK</span>
-          <h3 class="lang-en">Precision Snapping &amp; 2.3x Touch Loupe</h3>
-          <h3 class="lang-bg">Жив OSNAP магнит, OTRACK и 2.3× лупа</h3>
-          <p class="lang-en">Snap cleanly to Endpoints, Midpoints, Centers, and Dimension lines with dotted orthogonal OTRACK guides, a smart 2.3x loupe, and tap-to-inspect object details (entity type, linetype &amp; polyline width).</p>
-          <p class="lang-bg">Прецизно прихващане на краища, среди, центрове и коти, пунктирен OTRACK, умна 2.3× лупа и инспектор при докосване (тип обект, тип линия и дебелина на полилиния).</p>
+          <span class="card-badge">OSNAP + OTRACK + ZOOM</span>
+          <h3 class="lang-en">Precision Snapping, 2.3x Loupe &amp; Deep 2D Zoom</h3>
+          <h3 class="lang-bg">Жив OSNAP, OTRACK, 2.3× лупа и дълбок 2D зуум</h3>
+          <p class="lang-en">Snap cleanly to Endpoints, Midpoints, Centers, and Dimension lines with dotted orthogonal OTRACK guides, a 2.3x Touch Loupe, and an expanded 0.0005×–200000× 2D zoom range for effortless detail work on mixed-scale drawings.</p>
+          <p class="lang-bg">Прихващане на краища, среди, центрове и коти, пунктирен OTRACK, 2.3× лупа и разширен 2D зуум (0.0005×–200000×) за лесно приближаване и отдалечаване при чертежи с различни мащаби.</p>
         </article>
 
         <article class="card">
@@ -906,26 +915,26 @@
         </article>
 
         <article class="card">
-          <span class="card-badge">MOBILE 2D EDITOR</span>
-          <h3 class="lang-en">Full Quick Edit Hubs: Draw, Modify &amp; Hatch</h3>
-          <h3 class="lang-bg">Пълен 2D редактор: Draw, Modify и Hatch</h3>
-          <p class="lang-en">Quick Line (6 linetypes), Circle, Rectangle, Arrow + Ortho 90° lock, 5 Hatch patterns, White Mask (Wipeout), plus Modify tools: Move, Copy, Rotate 90°, Explode, Match Brush, Trim, Extend, and Offset.</p>
-          <p class="lang-bg">Линии (6 типа), кръг, правоъгълник, стрелка с Ortho 90°, 5 щриховки, бяла маска (Wipeout) и инструменти Modify: Move, Copy, Rotate 90°, Explode, Match Brush, Trim, Extend и Offset.</p>
+          <span class="card-badge">MOBILE 2D EDITOR &amp; XREF</span>
+          <h3 class="lang-en">Full Quick Edit Hubs, Smart Align &amp; XREF Insert</h3>
+          <h3 class="lang-bg">Пълен 2D редактор, Smart Align и XREF вмъкване</h3>
+          <p class="lang-en">Draw (Line w/ 6 linetypes, Circle, Rect, Arrow, 5 Hatches, Wipeout), Modify (Move, Copy, Rotate ±90°, Smart Align &amp; Scale, Explode, Match, Trim, Extend, Offset), plus local .DWG/.DXF XREF &amp; Layout frame insertion.</p>
+          <p class="lang-bg">Чертане (линии, кръг, правоъгълник, стрелка, 5 щриховки, бяла маска), редакция (Move, Copy, Rotate ±90°, Smart Align &amp; Scale, Explode, Match, Trim, Extend, Offset) и локално вмъкване на .DWG/.DXF (XREF).</p>
         </article>
 
         <article class="card">
           <span class="card-badge">VECTOR PDF &amp; SMART LAYERS</span>
-          <h3 class="lang-en">A4–A0 Plotting, Rolls &amp; Auto-Routed Layers</h3>
-          <h3 class="lang-bg">Векторен PDF (A4–A0) и умни слоеве</h3>
-          <p class="lang-en">Plot crisp vector PDFs (A4–A0 or 24"/36"/42" rolls, CTB Monochrome or Black + Accent) and PNGs while keeping edits organized automatically on pinned smart layers:</p>
-          <p class="lang-bg">Векторен PDF (A4–A0 или ролки 24"/36"/42", CTB Монохром или Черно + Акцент) и PNG, с автоматично подреждане на редакциите в умни слоеве:</p>
+          <h3 class="lang-en">A4–A0 Plotting, Viewports &amp; 2D/3D Smart Layers</h3>
+          <h3 class="lang-bg">Векторен PDF (A4–A0), Viewports и 2D/3D слоеве</h3>
+          <p class="lang-en">Plot crisp vector PDFs (A4–A0 or 600/900 mm rolls, interactive Paper Space Viewports, CTB Monochrome or Black + Accent) while keeping 2D and 3D edits organized automatically on pinned smart layers:</p>
+          <p class="lang-bg">Векторен PDF (A4–A0 или ролки 600/900 мм, интерактивни Paper Space Viewports, CTB Монохром или Черно + Акцент), с автоматично подреждане на 2D и 3D елементите в умни слоеве:</p>
           <div class="layer-pills">
             <span class="layer-pill">DWGLens_Draw</span>
             <span class="layer-pill">DWGLens_Hatch</span>
             <span class="layer-pill">DWGLens_Dim</span>
             <span class="layer-pill">DWGLens_Text</span>
-            <span class="layer-pill">DWGLens_Comment</span>
-            <span class="layer-pill">DWGLens_Mask</span>
+            <span class="layer-pill">DWGLens_3D_Walls</span>
+            <span class="layer-pill">DWGLens_3D_Slabs</span>
           </div>
         </article>
       </div>
@@ -945,8 +954,17 @@
             <span class="lang-en">Can DWGLens open 3D Revit (.RVT) files and slice them into 2D DXF on Android?</span>
             <span class="lang-bg">Може ли DWGLens да отваря 3D Revit (.RVT) файлове и да ги реже в 2D DXF на телефона?</span>
           </summary>
-          <p class="lang-en">Yes. DWGLens opens native 3D .RVT models (plus .STL, .OBJ, .GLB, .DAE, and .PLY) 100% locally on your Android device with no cloud upload. Use the Live 3D Z-Slice slider to section any floor elevation and export a real, editable 2D .DXF drawing instantly.</p>
-          <p class="lang-bg">Да. DWGLens отваря директно 3D .RVT модели (както и .STL, .OBJ, .GLB, .DAE и .PLY) 100% локално на Android без качване в облак. С живия 3D Z-Slice плъзгач можете да направите хоризонтален разрез на желаната кота и веднага да го експортирате като редактируем 2D .DXF чертеж.</p>
+          <p class="lang-en">Yes. DWGLens opens native 3D .RVT models (plus .OBJ, .STL, .GLB, .DAE, and .PLY) 100% locally on your Android device with no cloud upload. Slice along Z, X, or Y onto the canonical 2D XY plane and export a real, editable 2D .DXF drawing instantly.</p>
+          <p class="lang-bg">Да. DWGLens отваря директно 3D .RVT модели (както и .OBJ, .STL, .GLB, .DAE и .PLY) 100% локално на Android без качване в облак. Можете да режете по Z, X или Y директно в стандартната 2D XY равнина и веднага да експортирате редактируем 2D .DXF чертеж.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="lang-en">Can I generate 3D models from 2D plans or auto-fit mismatched 2D patches in Gemini In?</span>
+            <span class="lang-bg">Мога ли да генерирам 3D модели от 2D планове и как работи 2D Напасването в Gemini In?</span>
+          </summary>
+          <p class="lang-en">Yes. Gemini In accepts both 2D patches and 3D patches (DWGLENS_3D_PATCH_V1) to create 3D walls, slabs, and lines directly from 2D floor plans and save them as standard .OBJ files. When importing a 2D patch whose scale or coordinates differ from the open drawing, Smart 2D Auto-Fit offers a 1-tap Apply · Fit button right alongside raw 1:1 placement.</p>
+          <p class="lang-bg">Да. Gemini In приема както 2D, така и 3D пачове (DWGLENS_3D_PATCH_V1), за да създава 3D стени, плочи и линии директно от 2D планове и да ги записва в стандартен .OBJ файл. Ако 2D пачът е в различен мащаб или отместване от отворения чертеж, умното 2D Напасване предлага бутон Приложи · Напасни с 1 клик редом до суровото 1:1 поставяне.</p>
         </details>
 
         <details class="faq-item">
@@ -963,8 +981,8 @@
             <span class="lang-en">How can I analyze or rebuild an existing DWG/DXF drawing with Google Gemini?</span>
             <span class="lang-bg">Как да анализирам или пречертая съществуващ DWG/DXF чертеж с Google Gemini?</span>
           </summary>
-          <p class="lang-en">Open your drawing locally in DWGLens, hide unnecessary layers, frame the exact zone you want checked, and tap Gemini Out to export a combined Gemini PDF Report (vector drawing with X/Y coordinate rulers plus structured coordinates, texts, and quantities). Upload that PDF to Google Gemini to analyze BOQs or rebuild floor plans and elevations while preserving axes, then apply the returned patches via Gemini In.</p>
-          <p class="lang-bg">Отворете чертежа локално в DWGLens, скрийте излишните слоеве, оградете точната зона и натиснете Gemini Out, за да изнесете комбиниран Gemini PDF доклад с X/Y скала и координати. Качете го в Google Gemini за КСС анализ или пречертаване при запазени оси и приложете върнатите пачове през Gemini In.</p>
+          <p class="lang-en">Open your drawing locally in DWGLens, hide unnecessary layers, frame the exact zone you want checked, and tap Gemini Out to export a combined Gemini PDF Report (vector drawing with X/Y coordinate rulers, strict 1:1 unit lock, and structured coordinates, texts, and quantities). Upload that PDF to Google Gemini to analyze BOQs or rebuild floor plans and elevations while preserving axes, then apply the returned patches via Gemini In.</p>
+          <p class="lang-bg">Отворете чертежа локално в DWGLens, скрийте излишните слоеве, оградете точната зона и натиснете Gemini Out, за да изнесете комбиниран Gemini PDF доклад с X/Y скала, 1:1 заключване на единиците и координати. Качете го в Google Gemini за КСС анализ или пречертаване при запазени оси и приложете върнатите пачове през Gemini In.</p>
         </details>
 
         <details class="faq-item">
@@ -972,8 +990,8 @@
             <span class="lang-en">Is DWGLens free, or does it require a CAD subscription?</span>
             <span class="lang-bg">Безплатен ли е DWGLens или изисква месечен абонамент?</span>
           </summary>
-          <p class="lang-en">DWGLens is completely free with no subscriptions, no paywalls, and no account registration. Every tool — 3D BIM viewing, Live Z-Slicing, 2D editing, OSNAP, Multi-Dimension, layer management, vector PDF plotting, and the Gemini Portal — is unlocked from the start, supported only by one small top banner.</p>
-          <p class="lang-bg">DWGLens е напълно безплатен — без абонаменти, без заключени функции и без регистрация. Всички инструменти за 3D преглед, Z-разрези, 2D редакция, OSNAP, котиране, слоеве, векторен PDF и Gemini порталът са отключени веднага, само с един малък горен банер.</p>
+          <p class="lang-en">DWGLens is completely free with no subscriptions, no paywalls, and no account registration. Every tool — 3D BIM viewing, Live Z/X/Y Slicing, 2D &amp; 3D editing, OSNAP, Multi-Dimension, XREF insert, layer management, vector PDF plotting, and the Gemini Portal — is unlocked from the start, supported only by one small top banner.</p>
+          <p class="lang-bg">DWGLens е напълно безплатен — без абонаменти, без заключени функции и без регистрация. Всички инструменти за 3D преглед, Z/X/Y разрези, 2D и 3D редакция, OSNAP, котиране, XREF, слоеве, векторен PDF и Gemini порталът са отключени веднага, само с един малък горен банер.</p>
         </details>
 
         <details class="faq-item">
@@ -981,8 +999,8 @@
             <span class="lang-en">Does DWGLens work with LibreCAD and other desktop CAD programs?</span>
             <span class="lang-bg">Работи ли DWGLens с LibreCAD и други настолни CAD програми?</span>
           </summary>
-          <p class="lang-en">Yes. DWGLens reads binary .DWG, .DXF, and 3D .RVT files and saves your edits and 3D slices as clean, standard .DXF files preserving layers, colors, lineweights, and print layouts. They open cleanly in LibreCAD and any standard desktop CAD software.</p>
-          <p class="lang-bg">Да. DWGLens отваря бинарни .DWG, .DXF и 3D .RVT файлове и записва редакциите и 3D разрезите като стандартни .DXF файлове, запазвайки слоевете, цветовете и дебелините. Те се отварят чисто в LibreCAD и във всяка настолна CAD програма.</p>
+          <p class="lang-en">Yes. DWGLens reads binary .DWG, .DXF, and 3D .RVT/.OBJ files and saves your 2D edits and 3D slices as clean, standard .DXF files (preserving layers, colors, lineweights, and print layouts) and 3D models as .OBJ / .OBJ-ZIP files. They open cleanly in LibreCAD, Blender, and any standard desktop CAD software.</p>
+          <p class="lang-bg">Да. DWGLens отваря бинарни .DWG, .DXF и 3D .RVT/.OBJ файлове и записва 2D редакциите и 3D разрезите като стандартни .DXF файлове (със слоеве, цветове и дебелини), а 3D моделите като .OBJ / .OBJ-ZIP. Те се отварят чисто в LibreCAD, Blender и всяка настолна CAD програма.</p>
         </details>
 
         <details class="faq-item">
