@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
   <meta name="theme-color" content="#0b0f19">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="Captain Titanium - Official Support Portal & Privacy Policy for DWGLens, FocusAI, and Google Play Applications (Captain Titanium Neo)">
+  <meta name="description" content="Captain Titanium - Official Support Portal & Privacy Policy for DWGLens (2D/3D CAD & BIM Editor: DWG, DXF, RVT, OBJ, STL, GLB, DAE, PLY), FocusAI, and Google Play Applications (Captain Titanium Neo)">
   <title>Captain Titanium | Official Support Portal</title>
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%230b0f19' stroke='%2300e5ff' stroke-width='6'/%3E%3Ctext x='50' y='62' text-anchor='middle' fill='%2300e5ff' font-family='sans-serif' font-weight='900' font-size='38'%3ECT%3C/text%3E%3C/svg%3E">
@@ -518,6 +518,17 @@
       text-decoration: underline;
     }
 
+    .privacy-card code {
+      background: rgba(0, 229, 255, 0.08);
+      border: 1px solid rgba(0, 229, 255, 0.2);
+      color: #a5f3fc;
+      padding: 1px 5px;
+      border-radius: 5px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.8rem;
+      white-space: nowrap;
+    }
+
     @media (orientation: landscape) and (max-height: 640px), (min-width: 760px) {
       .container {
         max-width: 860px;
@@ -680,13 +691,17 @@
 
     <h2>Privacy Policy</h2>
     <p class="privacy-meta">
-      Applies to all Android applications published on <strong style="color:var(--text-primary);">Google Play</strong> by <strong style="color:var(--text-primary);">Captain Titanium</strong> (<strong style="color:var(--text-primary);">Captain Titanium Neo</strong>), including <strong style="color:var(--text-primary);">DWGLens</strong> (<code>com.dwglens.app</code>), <strong style="color:var(--text-primary);">FocusAI: Study &amp; Class Guard</strong> (<code>bg.focusai.guard.v4</code>), and related utility apps. Effective Date: December 1, 2026.
+      Applies to all Android applications published on <strong style="color:var(--text-primary);">Google Play</strong> by <strong style="color:var(--text-primary);">Captain Titanium</strong> (<strong style="color:var(--text-primary);">Captain Titanium Neo</strong>), including <strong style="color:var(--text-primary);">DWGLens</strong> (<code>com.dwglens.app</code>), <strong style="color:var(--text-primary);">FocusAI: Study &amp; Class Guard</strong> (<code>bg.focusai.guard.v4</code>), and related utility apps. Effective Date: December 1, 2026 &middot; Last Updated: January 1, 2027.
     </p>
 
     <h3>1. Local On-Device File Processing (DWGLens &amp; Document Tools)</h3>
     <p>
-      <strong>DWGLens</strong> opens and processes binary <code>.DWG</code> and <code>.DXF</code> CAD drawings 100% locally on your device. Your blueprints, files, layers, and measurements never leave your device and are never uploaded, viewed, or stored on external servers.
+      <strong>DWGLens</strong> opens, views, slices, and edits 2D CAD, 3D mesh, and BIM files 100% locally on your device, including <code>.DWG</code>, <code>.DXF</code>, <code>.RVT</code>, <code>.OBJ</code>, <code>.STL</code>, <code>.GLB</code>, <code>.DAE</code>, and <code>.PLY</code> (as well as optional <code>.MTL</code> material color files).
     </p>
+    <ul>
+      <li><strong>Zero Cloud Uploads:</strong> Your blueprints, 3D models, floor sections, layers, measurements, and edits never leave your device and are never uploaded, viewed, or stored on external servers.</li>
+      <li><strong>Local Caches &amp; 1-Tap Reset:</strong> To open large 2D/3D files smoothly offline, DWGLens may store temporary parsed caches and recent drawing entries locally on your device (IndexedDB). You can clear all opened drawings and 2D/3D caches at any time with the built-in <strong>Reset App</strong> button (ideal for shared tablets and work devices), preserving only your chosen interface language.</li>
+    </ul>
 
     <h3>2. Local On-Device Camera &amp; Sensor Processing (FocusAI: Study &amp; Class Guard)</h3>
     <p>
@@ -700,12 +715,12 @@
 
     <h3>3. No Accounts, Logins, or Personal Data Collection</h3>
     <p>
-      Our Google Play applications do not require user registration, accounts, passwords, or personal API keys. Session history, preferences, or recent items stay locally on your device. We do not directly collect names, phone numbers, home addresses, or payment details.
+      Our Google Play applications do not require user registration, accounts, passwords, or personal API keys. Session history, preferences, and recent items stay strictly on your device and can be cleared anytime via the app's reset controls or Android App Info settings. We do not directly collect names, phone numbers, home addresses, or payment details.
     </p>
 
     <h3>4. User-Initiated Exports &amp; Sharing</h3>
     <p>
-      When you choose to export or share a file (such as a PDF, Gemini Report, or image) to another app on your device (for example Google Gemini, email, or messaging apps), that action is initiated solely by you and governed by the receiving service's own privacy policy.
+      When you choose to export or share a file (such as a <code>.DXF</code>, <code>.OBJ</code>, <code>.MTL</code>, <code>.ZIP</code> archive, vector <code>.PDF</code>, Gemini Portal <code>.TXT</code> report, or <code>.PNG</code> image) to another app on your device (for example Google Gemini, email, or messaging apps), that action is initiated solely by you and governed by the receiving service's own privacy policy.
     </p>
 
     <h3>5. Advertising (Google AdMob)</h3>
